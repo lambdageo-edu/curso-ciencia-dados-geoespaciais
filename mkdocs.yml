@@ -78,7 +78,9 @@ nav:
       - "1. O que é ciência de dados geoespaciais":
           - Notas de aula: encontros/01-fundamentos.md
           - Notebook: notebooks/encontro01_vitrine.ipynb
-      - "2. Python e pandas": encontros/02-python-pandas.md
+      - "2. Python e pandas":
+          - Notas de aula: encontros/02-python-pandas.md
+          - Notebook: notebooks/encontro02_python_pandas.ipynb
       - "3. Limpeza, exploração e reprodutibilidade": encontros/03-limpeza-exploracao.md
       - "4. Dados vetoriais": encontros/04-vetor.md
       - "5. Raster e sensoriamento remoto": encontros/05-raster-sensoriamento.md

@@ -20,6 +20,14 @@
 - TOBLER, W. R. A computer movie simulating urban growth in the Detroit region. *Economic Geography*, v. 46, supl., p. 234–240, 1970. DOI: 10.2307/143141.
 - DORMAN, M.; GRASER, A.; NOWOSAD, J.; LOVELACE, R. *Geocomputation with Python*. Boca Raton: CRC Press, 2025. **(a conferir)**
 
+### Python e dados
+
+- HARRIS, C. R. et al. Array programming with NumPy. *Nature*, v. 585, n. 7825, p. 357–362, 2020. DOI: 10.1038/s41586-020-2649-2.
+- HUNTER, J. D. Matplotlib: a 2D graphics environment. *Computing in Science & Engineering*, v. 9, n. 3, p. 90–95, 2007. DOI: 10.1109/MCSE.2007.55.
+- KLUYVER, T. et al. Jupyter Notebooks: a publishing format for reproducible computational workflows. In: LOIZIDES, F.; SCHMIDT, B. (ed.). *Positioning and Power in Academic Publishing*. Amsterdam: IOS Press, 2016. p. 87–90. DOI: 10.3233/978-1-61499-649-1-87.
+- McKINNEY, W. Data structures for statistical computing in Python. In: PYTHON IN SCIENCE CONFERENCE, 9., 2010, Austin. *Proceedings* [...]. 2010. p. 56–61. DOI: 10.25080/Majora-92bf1922-00a.
+- WICKHAM, H. Tidy data. *Journal of Statistical Software*, v. 59, n. 10, p. 1–23, 2014. DOI: 10.18637/jss.v059.i10.
+
 ### Dados espaciais
 
 - TOMLIN, C. D. *Geographic Information Systems and Cartographic Modeling*. Englewood Cliffs: Prentice Hall, 1990. **(a conferir)**
