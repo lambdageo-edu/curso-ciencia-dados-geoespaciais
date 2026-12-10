@@ -1,0 +1,31 @@
+# Ciência de Dados Geoespaciais
+
+Material da disciplina **Ciência de Dados Geoespaciais: da análise à simulação** (LambdaGeo/UFMA), publicado como site MkDocs.
+
+A disciplina ensina a obter, organizar, visualizar e analisar dados com localização em Python, com dados abertos brasileiros, e termina com quatro encontros de modelagem dinâmica com o [DisSModel](https://github.com/DisSModel/dissmodel). O material vem principalmente dos livros [*Geospatial Modeling with Python*](https://github.com/LambdaGeo/geospatial-modeling-python) e [*Introdução ao Geoprocessamento e Sensoriamento Remoto*](https://lambdageo-edu.github.io/book-geoprocessamento-e-sensoriamento-remoto/), e da disciplina [*Modelagem Dinâmica Espacial*](https://github.com/lambdageo-edu/curso-modelagem-dinamica-espacial).
+
+O repositório traz só o material do aluno, um encontro por página. O plano da disciplina (cronograma, avaliação, projeto) fica fora daqui.
+
+Estado: em preparação; as páginas dos encontros 1 a 13 têm conteúdo, prática e leitura, e os notebooks ainda vão ser escritos.
+
+## Conteúdo
+
+```
+docs/
+  index.md          apresentação e lista dos encontros
+  encontros/        uma página por encontro (1 a 13)
+  bibliografia.md
+```
+
+## Ver o site localmente
+
+```bash
+python -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+make serve            # http://127.0.0.1:8000
+make build            # mkdocs build --strict
+```
+
+## Publicação
+
+O workflow `.github/workflows/site.yml` roda `mkdocs build --strict` em todo pull request e, a cada push na `main`, publica o site na branch `gh-pages`.

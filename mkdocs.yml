@@ -1,0 +1,92 @@
+site_name: Ciência de Dados Geoespaciais
+site_description: Proposta de disciplina (LambdaGeo/UFMA) — ciência de dados geoespaciais em Python, com dados abertos brasileiros, da análise à simulação.
+site_author: Sérgio Souza Costa
+copyright: LambdaGeo · UFMA
+site_url: https://lambdageo-edu.github.io/curso-ciencia-dados-geoespaciais/
+repo_url: https://github.com/lambdageo-edu/curso-ciencia-dados-geoespaciais
+repo_name: lambdageo-edu/curso-ciencia-dados-geoespaciais
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: pt
+  font: false
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.highlight
+    - search.share
+    - content.code.annotate
+    - content.code.copy
+    - content.tabs.link
+    - content.tooltips
+    - toc.follow
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Alternar para modo escuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Alternar para modo claro
+
+plugins:
+  - search:
+      lang: pt
+  - mkdocs-jupyter:
+      execute: false
+      include_source: true
+      ignore_h1_titles: true
+
+markdown_extensions:
+  - attr_list
+  - admonition
+  - pymdownx.details
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.superfences
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - tables
+  - toc:
+      permalink: true
+
+extra_css:
+  - stylesheets/lambdageo.css
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+
+nav:
+  - Início: index.md
+  - Encontros:
+      - "1. O que é ciência de dados geoespaciais": encontros/01-fundamentos.md
+      - "2. Python e pandas": encontros/02-python-pandas.md
+      - "3. Limpeza, exploração e reprodutibilidade": encontros/03-limpeza-exploracao.md
+      - "4. Dados vetoriais": encontros/04-vetor.md
+      - "5. Raster e sensoriamento remoto": encontros/05-raster-sensoriamento.md
+      - "6. Integração raster-vetor: a grade": encontros/06-integracao.md
+      - "7. Padrões de pontos": encontros/07-pontos.md
+      - "8. Vizinhança e autocorrelação": encontros/08-autocorrelacao.md
+      - "9. Regressão espacial": encontros/09-regressao.md
+      - "10. Dinâmica de sistemas": encontros/10-dinamica-sistemas.md
+      - "11. Autômatos celulares": encontros/11-automatos-celulares.md
+      - "12. Mudança de uso da terra": encontros/12-mudanca-uso-terra.md
+      - "13. Validação e cenários": encontros/13-validacao-cenarios.md
+
+  - Bibliografia: bibliografia.md
