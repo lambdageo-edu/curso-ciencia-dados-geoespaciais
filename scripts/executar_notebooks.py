@@ -28,6 +28,7 @@ SAIDA = RAIZ / "docs" / "notebooks"
 ENCONTROS = {
     "01": "encontro01_vitrine",
     "02": "encontro02_python_pandas",
+    "03": "encontro03_limpeza_exploracao",
 }
 
 

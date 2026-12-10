@@ -5,7 +5,7 @@
 Material da disciplina, elaborado no grupo LambdaGeo (UFMA). O aluno aprende a obter, organizar e analisar dados com localização (tabelas, vetores, rasters e séries de imagens), a testar se um padrão no mapa é real e, no fim, a simular o processo que gera o padrão, com o [DisSModel](https://github.com/DisSModel/dissmodel).
 
 !!! note "Estado deste material"
-    Em preparação. Os encontros 1 e 2 estão prontos (notas de aula e notebook); os demais têm por enquanto uma página com o conteúdo, a prática e a leitura de apoio.
+    Em preparação. Os encontros 1 a 3 estão prontos (notas de aula e notebook); os demais têm por enquanto uma página com o conteúdo, a prática e a leitura de apoio.
 
 | Bloco | Encontros |
 | --- | --- |

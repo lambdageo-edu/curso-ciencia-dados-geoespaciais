@@ -81,7 +81,9 @@ nav:
       - "2. Python e pandas":
           - Notas de aula: encontros/02-python-pandas.md
           - Notebook: notebooks/encontro02_python_pandas.ipynb
-      - "3. Limpeza, exploração e reprodutibilidade": encontros/03-limpeza-exploracao.md
+      - "3. Limpeza, exploração e reprodutibilidade":
+          - Notas de aula: encontros/03-limpeza-exploracao.md
+          - Notebook: notebooks/encontro03_limpeza_exploracao.ipynb
       - "4. Dados vetoriais": encontros/04-vetor.md
       - "5. Raster e sensoriamento remoto": encontros/05-raster-sensoriamento.md
       - "6. Integração raster-vetor: a grade": encontros/06-integracao.md

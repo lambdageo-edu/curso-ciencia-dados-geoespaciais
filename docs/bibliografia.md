@@ -28,6 +28,13 @@
 - McKINNEY, W. Data structures for statistical computing in Python. In: PYTHON IN SCIENCE CONFERENCE, 9., 2010, Austin. *Proceedings* [...]. 2010. p. 56–61. DOI: 10.25080/Majora-92bf1922-00a.
 - WICKHAM, H. Tidy data. *Journal of Statistical Software*, v. 59, n. 10, p. 1–23, 2014. DOI: 10.18637/jss.v059.i10.
 
+### Limpeza e análise exploratória
+
+- ANSCOMBE, F. J. Graphs in statistical analysis. *The American Statistician*, v. 27, n. 1, p. 17–21, 1973. DOI: 10.1080/00031305.1973.10478966.
+- RUBIN, D. B. Inference and missing data. *Biometrika*, v. 63, n. 3, p. 581–592, 1976. DOI: 10.1093/biomet/63.3.581.
+- TUKEY, J. W. *Exploratory Data Analysis*. Reading: Addison-Wesley, 1977.
+- WOOSTER, M. J.; ROBERTS, G.; PERRY, G. L. W.; KAUFMAN, Y. J. Retrieval of biomass combustion rates and totals from fire radiative power observations. *Journal of Geophysical Research*, v. 110, D24311, 2005. DOI: 10.1029/2005JD006318.
+
 ### Dados espaciais
 
 - TOMLIN, C. D. *Geographic Information Systems and Cartographic Modeling*. Englewood Cliffs: Prentice Hall, 1990. **(a conferir)**
@@ -56,3 +63,4 @@
 
 - NATIONAL ACADEMIES OF SCIENCES, ENGINEERING, AND MEDICINE. *Reproducibility and Replicability in Science*. Washington: The National Academies Press, 2019. DOI: 10.17226/25303.
 - SANDVE, G. K.; NEKRUTENKO, A.; TAYLOR, J.; HOVIG, E. Ten simple rules for reproducible computational research. *PLOS Computational Biology*, v. 9, n. 10, e1003285, 2013. DOI: 10.1371/journal.pcbi.1003285.
+- WILSON, G.; BRYAN, J.; CRANSTON, K.; KITZES, J.; NEDERBRAGT, L.; TEAL, T. K. Good enough practices in scientific computing. *PLOS Computational Biology*, v. 13, n. 6, e1005510, 2017. DOI: 10.1371/journal.pcbi.1005510.
