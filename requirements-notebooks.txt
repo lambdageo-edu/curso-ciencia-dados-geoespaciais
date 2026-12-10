@@ -1,0 +1,10 @@
+# Ambiente dos notebooks (versões a fixar quando os notebooks forem testados em sala)
+numpy
+pandas
+geopandas
+matplotlib
+jupyterlab
+# para reexecutar os notebooks pelo script
+nbformat
+nbclient
+ipykernel

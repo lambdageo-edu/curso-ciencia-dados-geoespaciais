@@ -15,6 +15,7 @@
 
 ### Ciência de dados geoespaciais
 
+- CÂMARA, G.; DAVIS, C.; MONTEIRO, A. M. V. (ed.). *Introdução à Ciência da Geoinformação*. São José dos Campos: INPE, 2001. Disponível on-line. **(a conferir)**
 - SINGLETON, A.; ARRIBAS-BEL, D. Geographic data science. *Geographical Analysis*, v. 53, n. 1, p. 61–75, 2021. DOI: 10.1111/gean.12194. **(a conferir)**
 - TOBLER, W. R. A computer movie simulating urban growth in the Detroit region. *Economic Geography*, v. 46, p. 234–240, 1970. **(a conferir)**
 - DORMAN, M.; GRASER, A.; NOWOSAD, J.; LOVELACE, R. *Geocomputation with Python*. Boca Raton: CRC Press, 2025. **(a conferir)**

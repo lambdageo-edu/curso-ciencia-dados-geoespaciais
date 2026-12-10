@@ -6,7 +6,7 @@ A disciplina ensina a obter, organizar, visualizar e analisar dados com localiza
 
 O repositório traz só o material do aluno, um encontro por página. O plano da disciplina (cronograma, avaliação, projeto) fica fora daqui.
 
-Estado: em preparação; as páginas dos encontros 1 a 13 têm conteúdo, prática e leitura, e os notebooks ainda vão ser escritos.
+Estado: em preparação. O encontro 1 tem notas de aula e notebook; os encontros 2 a 13 têm por enquanto a página com conteúdo, prática e leitura.
 
 ## Conteúdo
 
@@ -14,8 +14,21 @@ Estado: em preparação; as páginas dos encontros 1 a 13 têm conteúdo, práti
 docs/
   index.md          apresentação e lista dos encontros
   encontros/        uma página por encontro (1 a 13)
+  notebooks/        os notebooks dos encontros, já executados
   bibliografia.md
+scripts/
+  build_encontroNN.py      gera o notebook de cada encontro
+  executar_notebooks.py    gera, executa e grava em docs/notebooks/
 ```
+
+## Rodar ou regenerar os notebooks
+
+```bash
+pip install -r requirements-notebooks.txt
+make notebooks        # regenera a partir de scripts/ e reexecuta
+```
+
+Os notebooks leem os dados de commits fixos no GitHub e precisam de acesso a `raw.githubusercontent.com`.
 
 ## Ver o site localmente
 
