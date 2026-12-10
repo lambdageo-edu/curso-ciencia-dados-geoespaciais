@@ -7,17 +7,17 @@
 
 - COSTA, S. S. *Geospatial Modeling with Python*. São Luís: LambdaGeo/UFMA, 2026. Livro aberto, Volumes I e II. Disponível em: <https://github.com/LambdaGeo/geospatial-modeling-python>.
 - COSTA, S. S. *Introdução ao Geoprocessamento e Sensoriamento Remoto*. São Luís: LambdaGeo/UFMA, 2026. Livro aberto. Disponível em: <https://lambdageo-edu.github.io/book-geoprocessamento-e-sensoriamento-remoto/>.
-- REY, S. J.; ARRIBAS-BEL, D.; WOLF, L. J. *Geographic Data Science with Python*. Boca Raton: CRC Press, 2023. Versão aberta em: <https://geographicdata.science/book>. **(a conferir)**
-- DRUCK, S.; CARVALHO, M. S.; CÂMARA, G.; MONTEIRO, A. M. V. (ed.). *Análise Espacial de Dados Geográficos*. Brasília: Embrapa, 2004. **(a conferir)**
+- REY, S. J.; ARRIBAS-BEL, D.; WOLF, L. J. *Geographic Data Science with Python*. Boca Raton: Chapman & Hall/CRC, 2023. Versão aberta em: <https://geographicdata.science/book>.
+- DRUCK, S.; CARVALHO, M. S.; CÂMARA, G.; MONTEIRO, A. M. V. (ed.). *Análise Espacial de Dados Geográficos*. Planaltina: Embrapa, 2004.
 - McKINNEY, W. *Python for Data Analysis*. 3. ed. Sebastopol: O'Reilly, 2022. **(a conferir)**
 
 ## Complementar
 
 ### Ciência de dados geoespaciais
 
-- CÂMARA, G.; DAVIS, C.; MONTEIRO, A. M. V. (ed.). *Introdução à Ciência da Geoinformação*. São José dos Campos: INPE, 2001. Disponível on-line. **(a conferir)**
-- SINGLETON, A.; ARRIBAS-BEL, D. Geographic data science. *Geographical Analysis*, v. 53, n. 1, p. 61–75, 2021. DOI: 10.1111/gean.12194. **(a conferir)**
-- TOBLER, W. R. A computer movie simulating urban growth in the Detroit region. *Economic Geography*, v. 46, p. 234–240, 1970. **(a conferir)**
+- CÂMARA, G.; DAVIS, C.; MONTEIRO, A. M. V. (ed.). *Introdução à Ciência da Geoinformação*. São José dos Campos: INPE, 2001. (INPE-10506-RPQ/249).
+- SINGLETON, A.; ARRIBAS-BEL, D. Geographic data science. *Geographical Analysis*, v. 53, n. 1, p. 61–75, 2021. DOI: 10.1111/gean.12194.
+- TOBLER, W. R. A computer movie simulating urban growth in the Detroit region. *Economic Geography*, v. 46, supl., p. 234–240, 1970. DOI: 10.2307/143141.
 - DORMAN, M.; GRASER, A.; NOWOSAD, J.; LOVELACE, R. *Geocomputation with Python*. Boca Raton: CRC Press, 2025. **(a conferir)**
 
 ### Dados espaciais
@@ -35,7 +35,7 @@
 - ANSELIN, L. *Spatial Econometrics: Methods and Models*. Dordrecht: Kluwer, 1988. **(a conferir)**
 - BADDELEY, A.; RUBAK, E.; TURNER, R. *Spatial Point Patterns: Methodology and Applications with R*. Boca Raton: CRC Press, 2015. **(a conferir)**
 - DUQUE, J. C.; ANSELIN, L.; REY, S. J. The max-p-regions problem. *Journal of Regional Science*, v. 52, n. 3, p. 397–419, 2012. **(a conferir)**
-- REY, S. J.; ANSELIN, L. PySAL: a Python library of spatial analytical methods. *The Review of Regional Studies*, v. 37, n. 1, p. 5–27, 2007. **(a conferir)**
+- REY, S. J.; ANSELIN, L. PySAL: a Python library of spatial analytical methods. *The Review of Regional Studies*, v. 37, n. 1, p. 5–27, 2007. DOI: 10.52324/001c.8285.
 
 ### Do padrão ao processo
 

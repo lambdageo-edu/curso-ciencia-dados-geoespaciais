@@ -18,7 +18,7 @@ cells.append(md("""# Encontro 1 — Do dado ao processo em quatro passos
 
 """ + selo("encontro01_vitrine") + """
 
-Este notebook mostra, em pequeno, o que a disciplina inteira vai fazer. O dado são os focos de calor detectados por satélite no Maranhão em dois dias de setembro de 2026, do BDQueimadas, do INPE. Em quatro passos:
+Este notebook mostra, em pequeno, o que a disciplina inteira vai fazer. O dado são os focos de calor detectados por satélite no Maranhão em dois dias de setembro de 2026, do Banco de Dados de Queimadas do INPE (Setzer, Morelli e Souza, 2019). Em quatro passos:
 
 1. **o dado:** uma tabela em que cada linha tem um lugar;
 2. **o padrão:** onde os focos se concentram;
@@ -73,7 +73,7 @@ fig.colorbar(hb, ax=ax, shrink=0.6, label="focos por hexágono")
 ax.set_title("Densidade de focos")
 ax.set_axis_off()"""))
 
-cells.append(md("""O mapa mostra agrupamentos. Mas será que eles são reais, ou pontos espalhados ao acaso também formariam manchas parecidas? E um mesmo incêndio, visto por vários satélites, conta uma vez ou várias? Essas perguntas são o tema do **encontro 7**.
+cells.append(md("""O mapa mostra agrupamentos, como a primeira lei da geografia faria esperar: coisas próximas tendem a ser parecidas (Tobler, 1970). Mas será que eles são reais, ou pontos espalhados ao acaso também formariam manchas parecidas? E um mesmo incêndio, visto por vários satélites, conta uma vez ou várias? Essas perguntas são o tema do **encontro 7**.
 
 ✏️ **Pergunta 2.** Por que um município grande tende a ter mais focos, mesmo que o fogo não seja mais frequente nele?"""))
 
@@ -99,11 +99,11 @@ ax.set_axis_off()"""))
 
 cells.append(md("""✏️ **Pergunta 3.** Compare os mapas com células de 0,25°, 0,5° e 1°. A região "mais crítica" continua a mesma? O que acontece com o valor máximo?
 
-Esse efeito tem nome, **problema da unidade de área modificável**, e aparece sempre que agregamos dados em áreas. A grade volta no **encontro 6**, onde montamos uma com várias variáveis para os modelos."""))
+Esse efeito tem nome, **problema da unidade de área modificável** (Openshaw, 1984), e aparece sempre que agregamos dados em áreas. A grade volta no **encontro 6**, onde montamos uma com várias variáveis para os modelos."""))
 
 cells.append(md("""## 4. O processo
 
-Os passos 1 a 3 descrevem um **padrão**. Um modelo tenta reproduzir o **processo** que o gera. O mais simples para o fogo é um **autômato celular**:
+Os passos 1 a 3 descrevem um **padrão**. Um modelo tenta reproduzir o **processo** que o gera. O mais simples para o fogo é um **autômato celular**, o mesmo que a física usa para estudar a percolação (Stauffer e Aharony, 1992):
 
 - cada célula de uma grade é vazia ou tem vegetação;
 - o fogo começa na borda esquerda;
@@ -163,7 +163,7 @@ ax.set_title("Um limiar: abaixo dele o fogo apaga sozinho");"""))
 
 cells.append(md("""✏️ **Pergunta 4.** Em que densidade o comportamento muda? Uma pequena mudança na vegetação perto desse ponto tem efeito pequeno ou grande no fogo?
 
-Esse limiar não está escrito em nenhuma regra do modelo: ele surge da interação entre as células. Os **encontros 10 a 13** constroem modelos assim com o DisSModel, até um modelo de desmatamento sobre dados reais, comparado com o mapa observado.
+Esse limiar não está escrito em nenhuma regra do modelo: ele surge da interação entre as células. Numa grade infinita, ele fica em torno de 0,593 (Stauffer e Aharony, 1992); numa grade de 100 × 100 a transição é mais suave e aparece um pouco antes. Os **encontros 10 a 13** constroem modelos assim com o DisSModel, até um modelo de desmatamento sobre dados reais, comparado com o mapa observado.
 
 ## O que vem pela frente
 
@@ -172,7 +172,17 @@ Esse limiar não está escrito em nenhuma regra do modelo: ele surge da interaç
 | 1. o dado: tabelas, coordenadas, mapas | encontros 2 a 5 |
 | 2. o padrão: é real ou é acaso? | encontros 7 a 9 |
 | 3. a grade: juntar dados numa mesma unidade | encontro 6 |
-| 4. o processo: simular e comparar com o observado | encontros 10 a 13 |"""))
+| 4. o processo: simular e comparar com o observado | encontros 10 a 13 |
+
+## Referências
+
+OPENSHAW, S. *The Modifiable Areal Unit Problem*. Norwich: Geo Books, 1984. (Concepts and Techniques in Modern Geography, 38).
+
+SETZER, A.; MORELLI, F.; SOUZA, J. C. O banco de dados de queimadas do INPE. *Biodiversidade Brasileira*, v. 9, n. 1, p. 239, 2019.
+
+STAUFFER, D.; AHARONY, A. *Introduction to Percolation Theory*. 2. ed. London: Taylor & Francis, 1992.
+
+TOBLER, W. R. A computer movie simulating urban growth in the Detroit region. *Economic Geography*, v. 46, supl., p. 234–240, 1970. DOI: 10.2307/143141."""))
 
 nb = nbf.v4.new_notebook(cells=cells, metadata={"language_info": {"name": "python"}})
 nbf.write(nb, sys.argv[1] if len(sys.argv) > 1 else "encontro01_vitrine.ipynb")
