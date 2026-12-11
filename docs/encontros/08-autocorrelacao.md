@@ -75,7 +75,7 @@ Abra o [notebook do encontro 8](../notebooks/encontro08_autocorrelacao.ipynb) no
 
 ## Referências
 
-ANSELIN, L. Local indicators of spatial association: LISA. *Geographical Analysis*, v. 27, n. 2, p. 93–115, 1995.
+ANSELIN, L. Local indicators of spatial association: LISA. *Geographical Analysis*, v. 27, n. 2, p. 93–115, 1995. **(a conferir)**
 
 COSTA, S. S. *Geospatial Modeling with Python*. São Luís: LambdaGeo/UFMA, 2026a. Disponível em: <https://github.com/LambdaGeo/geospatial-modeling-python>.
 
@@ -83,7 +83,7 @@ DRUCK, S.; CARVALHO, M. S.; CÂMARA, G.; MONTEIRO, A. M. V. (ed.). *Análise Esp
 
 IBGE. *Malha Municipal Digital do Brasil 2025*. Rio de Janeiro: IBGE, 2025.
 
-MORAN, P. A. P. Notes on continuous stochastic phenomena. *Biometrika*, v. 37, n. 1/2, p. 17–23, 1950.
+MORAN, P. A. P. Notes on continuous stochastic phenomena. *Biometrika*, v. 37, n. 1/2, p. 17–23, 1950. **(a conferir)**
 
 REY, S. J.; ARRIBAS-BEL, D.; WOLF, L. J. *Geographic Data Science with Python*. Boca Raton: Chapman & Hall/CRC, 2023. Versão aberta: <https://geographicdata.science/book>.
 

@@ -32,6 +32,7 @@ ENCONTROS = {
     "04": "encontro04_vetor",
     "07": "encontro07_pontos",
     "08": "encontro08_autocorrelacao",
+    "09": "encontro09_regressao",
 }
 
 

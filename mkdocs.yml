@@ -84,12 +84,20 @@ nav:
       - "3. Limpeza, exploração e reprodutibilidade":
           - Notas de aula: encontros/03-limpeza-exploracao.md
           - Notebook: notebooks/encontro03_limpeza_exploracao.ipynb
-      - "4. Dados vetoriais": encontros/04-vetor.md
+      - "4. Dados vetoriais":
+          - Notas de aula: encontros/04-vetor.md
+          - Notebook: notebooks/encontro04_vetor.ipynb
       - "5. Raster e sensoriamento remoto": encontros/05-raster-sensoriamento.md
       - "6. Integração raster-vetor: a grade": encontros/06-integracao.md
-      - "7. Padrões de pontos": encontros/07-pontos.md
-      - "8. Vizinhança e autocorrelação": encontros/08-autocorrelacao.md
-      - "9. Regressão espacial": encontros/09-regressao.md
+      - "7. Padrões de pontos":
+          - Notas de aula: encontros/07-pontos.md
+          - Notebook: notebooks/encontro07_pontos.ipynb
+      - "8. Vizinhança e autocorrelação":
+          - Notas de aula: encontros/08-autocorrelacao.md
+          - Notebook: notebooks/encontro08_autocorrelacao.ipynb
+      - "9. Regressão espacial":
+          - Notas de aula: encontros/09-regressao.md
+          - Notebook: notebooks/encontro09_regressao.ipynb
       - "10. Dinâmica de sistemas": encontros/10-dinamica-sistemas.md
       - "11. Autômatos celulares": encontros/11-automatos-celulares.md
       - "12. Mudança de uso da terra": encontros/12-mudanca-uso-terra.md

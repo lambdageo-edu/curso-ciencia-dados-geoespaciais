@@ -49,6 +49,11 @@
 - ANSELIN, L. Local indicators of spatial association: LISA. *Geographical Analysis*, v. 27, n. 2, p. 93–115, 1995. **(a conferir)**
 - ANSELIN, L. *Spatial Econometrics: Methods and Models*. Dordrecht: Kluwer, 1988. **(a conferir)**
 - BADDELEY, A.; RUBAK, E.; TURNER, R. *Spatial Point Patterns: Methodology and Applications with R*. Boca Raton: CRC Press, 2015. **(a conferir)**
+- ANSELIN, L. *Exploring Spatial Data with GeoDa: a workbook*. Urbana: University of Illinois, 2005. **(a conferir)**
+- LESAGE, J.; PACE, R. K. *Introduction to Spatial Econometrics*. Boca Raton: CRC Press, 2009. **(a conferir)**
+- OPENSHAW, S. *The Modifiable Areal Unit Problem*. Norwich: Geo Books, 1984. (CATMOG 38). **(a conferir)**
+- O'SULLIVAN, D.; UNWIN, D. J. *Geographic Information Analysis*. 2. ed. Hoboken: Wiley, 2010. **(a conferir)**
+- RIPLEY, B. D. Modelling spatial patterns. *Journal of the Royal Statistical Society: Series B*, v. 39, n. 2, p. 172–212, 1977. **(a conferir)**
 - DUQUE, J. C.; ANSELIN, L.; REY, S. J. The max-p-regions problem. *Journal of Regional Science*, v. 52, n. 3, p. 397–419, 2012. **(a conferir)**
 - REY, S. J.; ANSELIN, L. PySAL: a Python library of spatial analytical methods. *The Review of Regional Studies*, v. 37, n. 1, p. 5–27, 2007. DOI: 10.52324/001c.8285.
 
