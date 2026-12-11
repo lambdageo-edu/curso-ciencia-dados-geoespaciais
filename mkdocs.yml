@@ -107,6 +107,8 @@ nav:
       - "12. Mudança de uso da terra":
           - Notas de aula: encontros/12-mudanca-uso-terra.md
           - Notebook: notebooks/encontro12_mudanca_uso_terra.ipynb
-      - "13. Validação e cenários": encontros/13-validacao-cenarios.md
+      - "13. Validação e cenários":
+          - Notas de aula: encontros/13-validacao-cenarios.md
+          - Notebook: notebooks/encontro13_validacao_cenarios.ipynb
 
   - Bibliografia: bibliografia.md
