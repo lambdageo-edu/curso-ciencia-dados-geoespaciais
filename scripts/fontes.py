@@ -8,6 +8,7 @@ REPO = ("https://raw.githubusercontent.com/lambdageo-edu/curso-ciencia-dados-geo
         "6576695deca5edcebba1453d48b6f62b50f855c2/dados/")
 LIVRO = ("https://raw.githubusercontent.com/LambdaGeo/geospatial-modeling-python/"
          "893b27046bdfac620eaaad14926fe2c3897d681b/docs/part2/")
+GOLDENS = "https://raw.githubusercontent.com/LambdaGeo/luccme-goldens/v1.1.0/sources/labs/data/"
 NOMES = ("https://raw.githubusercontent.com/kelvins/municipios-brasileiros/"
          "503e2f70bbf1b4b7ec0b1f68b09086ccc38fe861/csv/municipios.csv")
 
@@ -29,6 +30,12 @@ FONTES = {
     "municipios.csv": (
         [NOMES],
         "22bd03d004361329f69ddfa3f6c99cd53012aa53972a172e10b141288ad0b1fe"),
+    # lab01 do LuccME (Acre, células de 25 km² com frações de uso), luccme-goldens v1.1.0,
+    # DOI 10.5281/zenodo.23161342
+    "csAC.shp": ([GOLDENS + "csAC.shp"], "c43ca9d839bb3e7b7c503b7e85212ab5a828f6e1710d57297dbf23afa4cbb2b1"),
+    "csAC.dbf": ([GOLDENS + "csAC.dbf"], "7992ebdc67fd66a59917c26a685a36448bf9c5dc4b885bbb8c9ce5e2d55b9f8e"),
+    "csAC.shx": ([GOLDENS + "csAC.shx"], "2eba45b6f20dd3eec8a7e9d401e21a14a0ab49d93edd280af485a58b2426fc98"),
+    "csAC.prj": ([GOLDENS + "csAC.prj"], "e908f36376343a9fc35faf56c02ce51c3c9d59b154f617f38992c092f2ee03e9"),
 }
 
 

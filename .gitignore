@@ -4,6 +4,8 @@ __pycache__/
 .ipynb_checkpoints/
 # arquivos criados ao rodar os notebooks
 fogo.py
+floresta_acre.py
+acre_floresta.csv
 model.toml
 floresta*.gpkg
 saida*/

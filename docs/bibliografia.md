@@ -49,14 +49,23 @@
 - ANSELIN, L. Local indicators of spatial association: LISA. *Geographical Analysis*, v. 27, n. 2, p. 93–115, 1995. **(a conferir)**
 - ANSELIN, L. *Spatial Econometrics: Methods and Models*. Dordrecht: Kluwer, 1988. **(a conferir)**
 - BADDELEY, A.; RUBAK, E.; TURNER, R. *Spatial Point Patterns: Methodology and Applications with R*. Boca Raton: CRC Press, 2015. **(a conferir)**
+- ANSELIN, L. *Exploring Spatial Data with GeoDa: a workbook*. Urbana: University of Illinois, 2005. **(a conferir)**
+- LESAGE, J.; PACE, R. K. *Introduction to Spatial Econometrics*. Boca Raton: CRC Press, 2009. **(a conferir)**
+- OPENSHAW, S. *The Modifiable Areal Unit Problem*. Norwich: Geo Books, 1984. (CATMOG 38). **(a conferir)**
+- O'SULLIVAN, D.; UNWIN, D. J. *Geographic Information Analysis*. 2. ed. Hoboken: Wiley, 2010. **(a conferir)**
+- RIPLEY, B. D. Modelling spatial patterns. *Journal of the Royal Statistical Society: Series B*, v. 39, n. 2, p. 172–212, 1977. **(a conferir)**
 - DUQUE, J. C.; ANSELIN, L.; REY, S. J. The max-p-regions problem. *Journal of Regional Science*, v. 52, n. 3, p. 397–419, 2012. **(a conferir)**
 - REY, S. J.; ANSELIN, L. PySAL: a Python library of spatial analytical methods. *The Review of Regional Studies*, v. 37, n. 1, p. 5–27, 2007. DOI: 10.52324/001c.8285.
 
 ### Do padrão ao processo
 
 - COSTA, S. S.; SANTOS JUNIOR, N. J.; SOUSA, F. M.; BEZERRA, D. S. DisSModel: a Python framework for spatially explicit dynamic modeling. *Journal of Open Source Software*, v. 11, n. 128, 10827, 2026. DOI: 10.21105/joss.10827.
+- FORRESTER, J. W. *Industrial Dynamics*. Cambridge: MIT Press, 1961. **(a conferir)**
+- STERMAN, J. D. *Business Dynamics*: systems thinking and modeling for a complex world. Boston: McGraw-Hill, 2000. **(a conferir)**
 - GARDNER, M. Mathematical games: the fantastic combinations of John Conway's new solitaire game "life". *Scientific American*, v. 223, n. 4, p. 120–123, 1970. **(a conferir)**
+- STAUFFER, D.; AHARONY, A. *Introduction to Percolation Theory*. 2. ed. London: Taylor & Francis, 1992.
 - VERBURG, P. H.; SCHOT, P. P.; DIJST, M. J.; VELDKAMP, A. Land use change modelling: current practice and research priorities. *GeoJournal*, v. 61, n. 4, p. 309–324, 2004. DOI: 10.1007/s10708-004-4946-y.
+- VERBURG, P. H.; SOEPBOER, W.; VELDKAMP, A.; LIMPIADA, R.; ESPALDON, V.; MASTURA, S. S. A. Modeling the spatial dynamics of regional land use: the CLUE-S model. *Environmental Management*, v. 30, n. 3, p. 391–405, 2002. DOI: 10.1007/s00267-002-2630-x. **(a conferir)**
 - AGUIAR, A. P. D.; CARNEIRO, T.; ANDRADE, P.; ASSIS, T. LuccME-TerraME: an open-source framework for spatially explicit land use change modelling. *GLP News*, v. 8, p. 21–23, 2012.
 
 ### Reprodutibilidade

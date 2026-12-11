@@ -29,6 +29,13 @@ ENCONTROS = {
     "01": "encontro01_vitrine",
     "02": "encontro02_python_pandas",
     "03": "encontro03_limpeza_exploracao",
+    "04": "encontro04_vetor",
+    "07": "encontro07_pontos",
+    "08": "encontro08_autocorrelacao",
+    "09": "encontro09_regressao",
+    "10": "encontro10_dinamica_sistemas",
+    "11": "encontro11_automatos_celulares",
+    "12": "encontro12_mudanca_uso_terra",
 }
 
 
