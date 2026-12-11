@@ -63,7 +63,9 @@
 - FORRESTER, J. W. *Industrial Dynamics*. Cambridge: MIT Press, 1961. **(a conferir)**
 - STERMAN, J. D. *Business Dynamics*: systems thinking and modeling for a complex world. Boston: McGraw-Hill, 2000. **(a conferir)**
 - GARDNER, M. Mathematical games: the fantastic combinations of John Conway's new solitaire game "life". *Scientific American*, v. 223, n. 4, p. 120–123, 1970. **(a conferir)**
+- STAUFFER, D.; AHARONY, A. *Introduction to Percolation Theory*. 2. ed. London: Taylor & Francis, 1992.
 - VERBURG, P. H.; SCHOT, P. P.; DIJST, M. J.; VELDKAMP, A. Land use change modelling: current practice and research priorities. *GeoJournal*, v. 61, n. 4, p. 309–324, 2004. DOI: 10.1007/s10708-004-4946-y.
+- VERBURG, P. H.; SOEPBOER, W.; VELDKAMP, A.; LIMPIADA, R.; ESPALDON, V.; MASTURA, S. S. A. Modeling the spatial dynamics of regional land use: the CLUE-S model. *Environmental Management*, v. 30, n. 3, p. 391–405, 2002. DOI: 10.1007/s00267-002-2630-x. **(a conferir)**
 - AGUIAR, A. P. D.; CARNEIRO, T.; ANDRADE, P.; ASSIS, T. LuccME-TerraME: an open-source framework for spatially explicit land use change modelling. *GLP News*, v. 8, p. 21–23, 2012.
 
 ### Reprodutibilidade

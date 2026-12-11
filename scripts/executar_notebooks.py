@@ -35,6 +35,7 @@ ENCONTROS = {
     "09": "encontro09_regressao",
     "10": "encontro10_dinamica_sistemas",
     "11": "encontro11_automatos_celulares",
+    "12": "encontro12_mudanca_uso_terra",
 }
 
 
