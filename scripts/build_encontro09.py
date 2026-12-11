@@ -23,7 +23,11 @@ No encontro 8 medimos a autocorrelação de **uma** variável. Hoje a pergunta �
 
 cells.append(md("## 0. Preparação"))
 
-cells.append(code("""import hashlib
+cells.append(code("""import sys
+if "google.colab" in sys.modules:    # no Colab, instala o que falta (menos de 1 minuto)
+    %pip install -q "libpysal==4.15.1" "esda==2.10.0" "spreg==1.9.2"
+
+import hashlib
 import urllib.request
 from pathlib import Path
 

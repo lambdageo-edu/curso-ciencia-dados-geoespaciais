@@ -28,7 +28,11 @@ O exemplo serve para exercitar os métodos. Dois dias de focos são pouco para d
 
 cells.append(md("## 0. Preparação"))
 
-cells.append(code("""import hashlib
+cells.append(code("""import sys
+if "google.colab" in sys.modules:    # no Colab, instala o que falta (menos de 1 minuto)
+    %pip install -q "pointpats==2.6.0" "libpysal==4.15.1"
+
+import hashlib
 import urllib.request
 from pathlib import Path
 

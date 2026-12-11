@@ -26,7 +26,11 @@ Os focos de calor dos encontros 1 e 3 voltam, agora junto com os limites dos 217
 
 cells.append(md("## 0. Preparação"))
 
-cells.append(code("""import hashlib
+cells.append(code("""import sys
+if "google.colab" in sys.modules:    # no Colab, instala o que falta (menos de 1 minuto)
+    %pip install -q "mapclassify==2.11.0"
+
+import hashlib
 import urllib.request
 from pathlib import Path
 

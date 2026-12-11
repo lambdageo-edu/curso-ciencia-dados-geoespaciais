@@ -98,7 +98,9 @@ nav:
       - "9. Regressão espacial":
           - Notas de aula: encontros/09-regressao.md
           - Notebook: notebooks/encontro09_regressao.ipynb
-      - "10. Dinâmica de sistemas": encontros/10-dinamica-sistemas.md
+      - "10. Dinâmica de sistemas":
+          - Notas de aula: encontros/10-dinamica-sistemas.md
+          - Notebook: notebooks/encontro10_dinamica_sistemas.ipynb
       - "11. Autômatos celulares": encontros/11-automatos-celulares.md
       - "12. Mudança de uso da terra": encontros/12-mudanca-uso-terra.md
       - "13. Validação e cenários": encontros/13-validacao-cenarios.md
