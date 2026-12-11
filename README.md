@@ -11,7 +11,7 @@ Estado: em preparação. Os encontros 1 a 3 têm notas de aula e notebook; os en
 ## Conteúdo
 
 ```
-dados/              dados guardados no repositório (ver dados/README.md)
+dados/              cópias dos dados de fontes externas (ver dados/README.md)
 docs/
   index.md          apresentação e lista dos encontros
   encontros/        uma página por encontro (1 a 13)
@@ -20,7 +20,6 @@ docs/
 scripts/
   build_encontroNN.py      gera o notebook de cada encontro
   executar_notebooks.py    gera, executa e grava em docs/notebooks/
-  preparar_malha_ma.py     gera dados/municipios_ma.gpkg a partir da fonte
 ```
 
 ## Rodar ou regenerar os notebooks
