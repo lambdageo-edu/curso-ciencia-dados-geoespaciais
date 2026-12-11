@@ -6,7 +6,7 @@ A disciplina ensina a obter, organizar, visualizar e analisar dados com localiza
 
 O repositório traz só o material do aluno, um encontro por página. O plano da disciplina (cronograma, avaliação, projeto) fica fora daqui.
 
-Estado: em preparação. Os encontros 1 a 4 e 7 a 10 têm notas de aula e notebook; os encontros 5, 6 e 11 a 13 têm por enquanto a página com conteúdo, prática e leitura.
+Estado: em preparação. Os encontros 1 a 4 e 7 a 11 têm notas de aula e notebook; os encontros 5, 6, 12 e 13 têm por enquanto a página com conteúdo, prática e leitura.
 
 ## Conteúdo
 

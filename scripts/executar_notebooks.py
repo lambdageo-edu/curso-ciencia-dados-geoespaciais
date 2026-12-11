@@ -34,6 +34,7 @@ ENCONTROS = {
     "08": "encontro08_autocorrelacao",
     "09": "encontro09_regressao",
     "10": "encontro10_dinamica_sistemas",
+    "11": "encontro11_automatos_celulares",
 }
 
 
