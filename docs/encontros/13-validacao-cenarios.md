@@ -1,6 +1,6 @@
 # 13. Validação e cenários
 
-Estas notas acompanham o décimo terceiro encontro, que fecha o bloco de modelagem perguntando se o modelo do encontro 12 se parece com o mundo. O exemplo continua sendo o lab01 do LuccME (Aguiar et al., 2012), o Acre em células de 5 km, que traz os mapas observados de 2011 e 2014. As referências completas estão no fim.
+Estas notas acompanham o décimo terceiro encontro, que fecha o bloco de modelagem perguntando se o modelo do encontro 12 se parece com o mundo. O exemplo continua sendo o lab01 do LuccME (Aguiar et al., 2012), o Acre em células de 5 km, que traz os mapas observados de 2011 e 2014. O texto de referência é o [capítulo 26b do livro](https://lambdageo.github.io/geospatial-modeling-python/part5/ch26b_validation/) (Costa, 2026a), em inglês, que segue o mesmo roteiro com o código completo. As referências completas estão no fim.
 
 ## 1. Verificação e validação
 
@@ -57,6 +57,8 @@ Abra o [notebook do encontro 13](../notebooks/encontro13_validacao_cenarios.ipyn
 
 ## Leitura de apoio
 
+- Costa (2026a), [cap. 26b](https://lambdageo.github.io/geospatial-modeling-python/part5/ch26b_validation/) (validação contra mapas observados: o roteiro deste encontro, com o lab01 e o lab15).
+- Costa (2026a), [cap. 32, seção *Uncertainty in a Land Change Model*](https://lambdageo.github.io/geospatial-modeling-python/part7/ch32_ensemble/#uncertainty-in-a-land-change-model) (quanto o mapa simulado depende dos coeficientes, e por que concordância entre rodadas não é acerto).
 - Costa (2026a), cap. 30 (verificação contra uma implementação de referência) e cap. 26 (modelos de mudança de uso da terra).
 - Costa (2026c), encontro 13 (a mesma validação com a alocação discreta, no lab15).
 - Pontius et al. (2008), sobretudo a comparação de vários modelos com o modelo nulo.
@@ -69,8 +71,8 @@ COSTA, S. S. *Geospatial Modeling with Python*. São Luís: LambdaGeo/UFMA, 2026
 
 COSTA, S. S. *Modelagem Dinâmica Espacial*: notas de curso. São Luís: LambdaGeo/UFMA, 2026c. Disponível em: <https://lambdageo-edu.github.io/curso-modelagem-dinamica-espacial/>.
 
-PONTIUS JR., R. G.; HUFFAKER, D.; DENMAN, K. Useful techniques of validation for spatially explicit land-change models. *Ecological Modelling*, v. 179, n. 4, p. 445–461, 2004. **(a conferir)**
+PONTIUS JR., R. G.; HUFFAKER, D.; DENMAN, K. Useful techniques of validation for spatially explicit land-change models. *Ecological Modelling*, v. 179, n. 4, p. 445–461, 2004. DOI: 10.1016/j.ecolmodel.2004.05.010.
 
 PONTIUS JR., R. G. et al. Comparing the input, output, and validation maps for several models of land change. *The Annals of Regional Science*, v. 42, n. 1, p. 11–37, 2008. DOI: 10.1007/s00168-007-0138-2.
 
-PONTIUS JR., R. G.; MILLONES, M. Death to Kappa: birth of quantity disagreement and allocation disagreement for accuracy assessment. *International Journal of Remote Sensing*, v. 32, n. 15, p. 4407–4429, 2011. **(a conferir)**
+PONTIUS JR., R. G.; MILLONES, M. Death to Kappa: birth of quantity disagreement and allocation disagreement for accuracy assessment. *International Journal of Remote Sensing*, v. 32, n. 15, p. 4407–4429, 2011. DOI: 10.1080/01431161.2011.552923.

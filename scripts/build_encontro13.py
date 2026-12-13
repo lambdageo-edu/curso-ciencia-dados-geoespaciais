@@ -25,6 +25,8 @@ O lab01 traz os mapas observados de 2011 e 2014, que o encontro 12 deixou de lad
 5. calibrar num período e validar no outro;
 6. cenários, sabendo o tamanho do erro.
 
+O mesmo roteiro, em inglês e com o código completo, está no [capítulo 26b do livro](https://lambdageo.github.io/geospatial-modeling-python/part5/ch26b_validation/) (Costa, 2026a), que valida também o lab15, um modelo de alocação discreta.
+
 🔧 = troque um valor e rode de novo; ✏️ = responda."""))
 
 cells.append(md("""## 0. Preparação
