@@ -47,11 +47,11 @@ O I global responde se há agrupamento **em algum lugar**, não **onde**. Os **i
 - **baixo-baixo:** valor baixo cercado de valores baixos;
 - **alto-baixo** e **baixo-alto:** discrepantes, diferentes do seu entorno.
 
-No Maranhão, a mancha alto-alto ocupa o sul do estado, com os doze municípios da região de Balsas no centro. As manchas baixo-baixo vão da Ilha do Maranhão e da Baixada (Pinheiro) ao litoral leste (Barreirinhas) e descem por Itapecuru Mirim e Codó até Pedreiras (Costa, 2026a, cap. 12; Rey, Arribas-Bel e Wolf, 2023, cap. 7).
+No Maranhão, a mancha alto-alto ocupa o sul do estado, com os doze municípios da região de Balsas no centro. As manchas baixo-baixo vão da Ilha do Maranhão e da Baixada (Pinheiro) ao litoral leste (Barreirinhas) (Costa, 2026a, cap. 12; Rey, Arribas-Bel e Wolf, 2023, cap. 7). O notebook usa o p **bilateral** (`alternative="two-sided"`). O padrão do `esda` é um p *direcional*, metade do bilateral, com o qual um limiar de 5% se comporta como 10%; com ele, as manchas baixo-baixo pareceriam descer também por Itapecuru Mirim e Codó até Pedreiras.
 
 ### A armadilha das comparações múltiplas
 
-Cada município é um teste. Com 217 testes ao nível de 5%, cerca de 11 dão "significativos" mesmo num mapa sem padrão nenhum. No notebook, embaralhamos os valores e rodamos o LISA de novo: aparecem 13 municípios "significativos". Por isso o mapa LISA pede três cuidados:
+Cada município é um teste. Com 217 testes ao nível de 5%, cerca de 11 dão "significativos" mesmo num mapa sem padrão nenhum. No notebook, embaralhamos os valores 99 vezes e rodamos o LISA em cada mapa: com o p bilateral aparecem em média 10 municípios "significativos", e com o direcional, o padrão do `esda`, cerca de 20, o dobro. No mapa real, com o bilateral, são 46. Por isso o mapa LISA pede três cuidados:
 
 1. só interpretar o LISA quando o I global também for significativo;
 2. desconfiar de municípios significativos isolados e dar mais peso a manchas de vários vizinhos;

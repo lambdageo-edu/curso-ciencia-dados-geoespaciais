@@ -177,12 +177,12 @@ O I global diz se há agrupamento **em algum lugar**; não diz **onde**. Os **in
 - **baixo-baixo (BB):** valor baixo cercado de valores baixos;
 - **alto-baixo (AB)** e **baixo-alto (BA):** discrepantes, diferentes do entorno.
 
-Só pintamos os municípios cujo I local é significativo pelo teste de permutação."""))
+Só pintamos os municípios cujo I local é significativo pelo teste de permutação, com o p **bilateral** (`alternative="two-sided"`). O padrão do `esda` é outro, um p *direcional*, calculado só na cauda em que o valor caiu. Ele é metade do bilateral, e com ele um limiar de 0,05 se comporta como 0,10 (Costa, 2026a, cap. 12)."""))
 
 cells.append(code("""ALFA = 0.05     # 🔧 experimente 0.01
 
 np.random.seed(SEMENTE)
-lisa = Moran_Local(ma["agro"].values, w, permutations=999)
+lisa = Moran_Local(ma["agro"].values, w, permutations=999, alternative="two-sided")   # p bilateral
 ROTULOS = {1: "alto-alto", 2: "baixo-alto", 3: "baixo-baixo", 4: "alto-baixo"}
 CORES = {"alto-alto": "#d7191c", "baixo-baixo": "#2c7bb6", "baixo-alto": "#abd9e9",
          "alto-baixo": "#fdae61", "não significativo": "#eeeeee"}
@@ -203,16 +203,20 @@ cells.append(md("""✏️ **Pergunta 4.** Em que regiões do estado ficam as man
 
 ### Quantos agrupamentos o acaso também produz?
 
-Cada município é um teste. Com 217 testes a 5%, cerca de 11 dariam "significativos" mesmo sem padrão nenhum. Para ver isso, embaralhamos os valores entre os municípios (agora não há padrão, por construção) e rodamos o LISA de novo:"""))
+Cada município é um teste. Com 217 testes a 5%, cerca de 11 dariam "significativos" mesmo sem padrão nenhum. Para ver isso, embaralhamos os valores entre os municípios (agora não há padrão, por construção), rodamos o LISA de novo e repetimos 99 vezes, contando os "significativos" com o p bilateral e com o direcional:"""))
 
 cells.append(code("""rng = np.random.default_rng(SEMENTE)
-np.random.seed(SEMENTE)
-embaralhado = rng.permutation(ma["agro"].values)
-print(f"I de Moran dos valores embaralhados: {Moran(embaralhado, w, permutations=0).I:.3f}")
-lisa_acaso = Moran_Local(embaralhado, w, permutations=999)
-print("municípios 'significativos' sem padrão nenhum:", (lisa_acaso.p_sim < ALFA).sum(), "de", len(ma))"""))
+contagens = {"bilateral": [], "direcional (padrão do esda)": []}
+for r in range(99):                                 # 99 mapas sem padrão
+    embaralhado = rng.permutation(ma["agro"].values)
+    for nome, alternativa in [("bilateral", "two-sided"), ("direcional (padrão do esda)", None)]:
+        l = Moran_Local(embaralhado, w, permutations=999, seed=r, alternative=alternativa)
+        contagens[nome].append(int((l.p_sim < ALFA).sum()))
+for nome, n in contagens.items():
+    print(f"{nome:28s} média {np.mean(n):4.1f} de {len(ma)}; em 90% dos mapas, entre {np.percentile(n, 5):.0f} e {np.percentile(n, 95):.0f}")
+print(f"{'no mapa real (bilateral)':28s} {(lisa.p_sim < ALFA).sum()}")"""))
 
-cells.append(md("""Por isso o mapa LISA se lê com cuidado: municípios significativos isolados podem ser acaso; manchas de vários municípios vizinhos, num mapa cujo I global também é significativo, são mais convincentes. Baixar o limiar (🔧 `ALFA = 0.01`) reduz os falsos positivos, ao custo de perder agrupamentos reais.
+cells.append(md("""Com o p bilateral, o acaso marca cerca de 5% dos municípios, como o limiar promete; com o direcional, o dobro. Mesmo assim o mapa LISA se lê com cuidado: municípios significativos isolados podem ser acaso; manchas de vários municípios vizinhos, num mapa cujo I global também é significativo, são mais convincentes. Baixar o limiar (🔧 `ALFA = 0.01`) reduz os falsos positivos, ao custo de perder agrupamentos reais.
 
 ## Para casa
 
