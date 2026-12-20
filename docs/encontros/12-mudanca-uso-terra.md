@@ -30,13 +30,15 @@ A tolerância do script do lab01 é de 5.000 km², mais de três vezes toda a mu
 
 Lado a lado, os mapas de cada ano mostram o mesmo padrão com intensidades diferentes. O potencial é calculado uma vez a partir das variáveis fixas e da fração atual, e a mudança de um ano é pequena perto dele; por isso a ordem das células quase não muda.
 
-A alocação **discreta** (o CLUE-S de Verburg et al., 2002) é a alternativa para mapas de classes, como o MapBiomas, em que cada célula é de uma classe só: ela troca a classe da célula inteira, e o potencial costuma ser uma regressão logística. Ela é tratada no curso de Modelagem Dinâmica Espacial (Costa, 2026c, encontro 11).
+A alocação **discreta** (o CLUE-S de Verburg et al., 2002) é a alternativa para mapas de classes, como o MapBiomas, em que cada célula é de uma classe só: ela troca a classe da célula inteira, e o potencial costuma ser uma regressão logística. Ela está no capítulo 26 do livro, com o lab15 (Costa, 2026a, cap. 26).
 
 ## 5. Cenários
 
 Um **cenário** é uma história plausível sobre o futuro, escrita de um jeito que o modelo entende. No notebook, a tendência segue a demanda do encontro 10 até 2030, e a governança reduz à metade o desmatamento de cada ano. Só a demanda muda. A governança evita cerca de 2.750 km² de desmatamento até 2030, e o desmatamento evitado fica nas mesmas manchas em que o potencial é alto, porque o potencial é o mesmo nos dois cenários. Uma política real (fiscalização, crédito, áreas protegidas) mudaria também o onde, e o modelo só a representa se ela entrar no potencial ou numa restrição.
 
 ## 6. Prática
+
+Antes do encontro, cada grupo lê um dos dois artigos da [ficha de leitura](12-ficha.md), sobre modelos de mudança de uso da terra na Amazônia, e a preenche em aula.
 
 Abra o [notebook do encontro 12](../notebooks/encontro12_mudanca_uso_terra.ipynb) no Colab. Ele monta a demanda do lab01 e a do encontro 10, ajusta as regressões do potencial, mostra o laço da alocação em 20 células, roda o lab01 com as duas tolerâncias, desenha o desmatamento ano a ano e compara os cenários de tendência e de governança até 2030.
 
@@ -49,14 +51,11 @@ Abra o [notebook do encontro 12](../notebooks/encontro12_mudanca_uso_terra.ipynb
 ## Leitura de apoio
 
 - Costa (2026a), cap. 26 (modelos de mudança de uso da terra) e cap. 31 (um fluxo aberto de modelagem de uso da terra, das fontes aos critérios de aceitação, como estudo de caso).
-- Costa (2026c), encontros 9 e 11.
 
 ## Referências
 
 AGUIAR, A. P. D.; CARNEIRO, T.; ANDRADE, P.; ASSIS, T. LuccME-TerraME: an open-source framework for spatially explicit land use change modelling. *GLP News*, v. 8, p. 21–23, 2012.
 
 COSTA, S. S. *Geospatial Modeling with Python*. São Luís: LambdaGeo/UFMA, 2026a. Disponível em: <https://github.com/LambdaGeo/geospatial-modeling-python>.
-
-COSTA, S. S. *Modelagem Dinâmica Espacial*: notas de curso. São Luís: LambdaGeo/UFMA, 2026c. Disponível em: <https://lambdageo-edu.github.io/curso-modelagem-dinamica-espacial/>.
 
 VERBURG, P. H.; SOEPBOER, W.; VELDKAMP, A.; LIMPIADA, R.; ESPALDON, V.; MASTURA, S. S. A. Modeling the spatial dynamics of regional land use: the CLUE-S model. *Environmental Management*, v. 30, n. 3, p. 391–405, 2002. DOI: 10.1007/s00267-002-2630-x. **(a conferir)**

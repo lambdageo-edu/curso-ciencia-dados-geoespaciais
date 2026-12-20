@@ -2,11 +2,11 @@
 
 Material da disciplina **Ciência de Dados Geoespaciais: da análise à simulação** (LambdaGeo/UFMA), publicado como site MkDocs.
 
-A disciplina ensina a obter, organizar, visualizar e analisar dados com localização em Python, com dados abertos brasileiros, e termina com quatro encontros de modelagem dinâmica com o [DisSModel](https://github.com/DisSModel/dissmodel). O material vem principalmente dos livros [*Geospatial Modeling with Python*](https://github.com/LambdaGeo/geospatial-modeling-python) e [*Introdução ao Geoprocessamento e Sensoriamento Remoto*](https://lambdageo-edu.github.io/book-geoprocessamento-e-sensoriamento-remoto/), e da disciplina [*Modelagem Dinâmica Espacial*](https://github.com/lambdageo-edu/curso-modelagem-dinamica-espacial).
+A disciplina ensina a obter, organizar, visualizar e analisar dados com localização em Python, com dados abertos brasileiros, e termina com quatro encontros de modelagem dinâmica com o [DisSModel](https://github.com/DisSModel/dissmodel). O material vem principalmente dos livros [*Geospatial Modeling with Python*](https://github.com/LambdaGeo/geospatial-modeling-python) e [*Introdução ao Geoprocessamento e Sensoriamento Remoto*](https://lambdageo-edu.github.io/book-geoprocessamento-e-sensoriamento-remoto/).
 
 O repositório traz só o material do aluno, um encontro por página. O plano da disciplina (cronograma, avaliação, projeto) fica fora daqui.
 
-Estado: em preparação. Os encontros 1 a 4 e 7 a 13 têm notas de aula e notebook; os encontros 5 e 6 têm por enquanto a página com conteúdo, prática e leitura.
+Estado: em preparação. Os encontros 1 a 4 e 7 a 13 têm notas de aula e notebook; os encontros 5 e 6 têm notebook e uma página com conteúdo, prática e leitura, ainda sem as notas de aula.
 
 ## Conteúdo
 

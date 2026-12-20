@@ -3,6 +3,8 @@ numpy
 pandas
 geopandas
 matplotlib
+rasterio                     # encontro 5
+disscube[dissmodel]==0.6.1   # encontro 6
 jupyterlab
 # para reexecutar os notebooks pelo script
 nbformat

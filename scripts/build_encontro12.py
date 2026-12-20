@@ -246,7 +246,7 @@ cells.append(md("""O potencial é negativo (azul) ao longo das estradas, onde j�
 
 ✏️ **Pergunta 2.** Compare o mapa do ganho com o de assentamentos da seção 1. Que variável do potencial explica o que você vê?
 
-O DisSLUCC tem também a alocação **discreta** (o CLUE-S, de Verburg et al., 2002), para dados em que cada célula é de uma classe só, como um mapa do MapBiomas: em vez de mudar frações, ela troca a classe da célula inteira, e o potencial costuma ser uma regressão logística. Ela fica para o curso de Modelagem Dinâmica Espacial (Costa, 2026c, encontro 11).
+O DisSLUCC tem também a alocação **discreta** (o CLUE-S, de Verburg et al., 2002), para dados em que cada célula é de uma classe só, como um mapa do MapBiomas: em vez de mudar frações, ela troca a classe da célula inteira, e o potencial costuma ser uma regressão logística. Ela está no capítulo 26 do livro, com o lab15 (Costa, 2026a, cap. 26).
 
 ## 5. Ano a ano
 
@@ -317,8 +317,6 @@ cells.append(md("""✏️ **Pergunta 4.** O desmatamento evitado está espalhado
 ## Referências
 
 COSTA, S. S. *Geospatial Modeling with Python*. São Luís: LambdaGeo/UFMA, 2026a. Caps. 26 e 31.
-
-COSTA, S. S. *Modelagem Dinâmica Espacial*: notas de curso. São Luís: LambdaGeo/UFMA, 2026c. Encontros 9 e 11.
 
 VERBURG, P. H.; SOEPBOER, W.; VELDKAMP, A.; LIMPIADA, R.; ESPALDON, V.; MASTURA, S. S. A. Modeling the spatial dynamics of regional land use: the CLUE-S model. *Environmental Management*, v. 30, n. 3, p. 391–405, 2002. DOI: 10.1007/s00267-002-2630-x.
 

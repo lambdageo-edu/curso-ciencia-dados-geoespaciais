@@ -1,7 +1,7 @@
 # 5. Raster e sensoriamento remoto
 
 !!! note "Material em preparação"
-    O notebook deste encontro ainda não foi escrito.
+    As notas de aula deste encontro ainda não foram escritas. O [notebook](../notebooks/encontro05_raster.ipynb) já traz a primeira parte da prática: a área de cada classe do MapBiomas na Ilha do Maranhão.
 
 ## Conteúdo
 

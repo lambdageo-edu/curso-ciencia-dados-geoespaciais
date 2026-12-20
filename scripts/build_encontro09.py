@@ -192,7 +192,7 @@ cells.append(md("""Com a indústria no modelo, o R² do MQO sobe de cerca de 0,1
 
 ## 6. O potencial do lab01: a regressão que vira modelo
 
-No encontro 12, o modelo de mudança de uso da terra do LuccME decide **onde** o desmatamento acontece por um **potencial**: uma regressão linear da fração desmatada de cada célula sobre fatores como a distância às rodovias. O lab01 cobre o Acre com 6.574 células de 5 km × 5 km. A regressão abaixo é a do lab01, sobre o mapa de 2008: os coeficientes batem com os do script do LuccME (encontro 11 do curso de Modelagem Dinâmica Espacial)."""))
+No encontro 12, o modelo de mudança de uso da terra do LuccME decide **onde** o desmatamento acontece por um **potencial**: uma regressão linear da fração desmatada de cada célula sobre fatores como a distância às rodovias. O lab01 cobre o Acre com 6.574 células de 5 km × 5 km. A regressão abaixo é a do lab01, sobre o mapa de 2008: os coeficientes batem com os do script do LuccME (Costa, 2026a, cap. 26)."""))
 
 cells.append(code("""for extensao in ["shp", "dbf", "shx", "prj"]:     # um shapefile são vários arquivos na mesma pasta
     baixar_conferido(f"csAC.{extensao}")
@@ -250,9 +250,7 @@ ANSELIN, L. *Spatial Econometrics*: methods and models. Dordrecht: Kluwer, 1988.
 
 ANSELIN, L. *Exploring Spatial Data with GeoDa*: a workbook. Urbana: University of Illinois, 2005. **(a conferir)**
 
-COSTA, S. S. *Geospatial Modeling with Python*. São Luís: LambdaGeo/UFMA, 2026a. Cap. 13.
-
-COSTA, S. S. *Modelagem Dinâmica Espacial*: notas de curso. São Luís: LambdaGeo/UFMA, 2026c. Encontro 11.
+COSTA, S. S. *Geospatial Modeling with Python*. São Luís: LambdaGeo/UFMA, 2026a. Caps. 13 e 26.
 
 LESAGE, J.; PACE, R. K. *Introduction to Spatial Econometrics*. Boca Raton: CRC Press, 2009.
 

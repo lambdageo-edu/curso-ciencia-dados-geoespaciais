@@ -60,7 +60,6 @@ Abra o [notebook do encontro 13](../notebooks/encontro13_validacao_cenarios.ipyn
 - Costa (2026a), [cap. 26b](https://lambdageo.github.io/geospatial-modeling-python/part5/ch26b_validation/) (validação contra mapas observados: o roteiro deste encontro, com o lab01 e o lab15).
 - Costa (2026a), [cap. 32, seção *Uncertainty in a Land Change Model*](https://lambdageo.github.io/geospatial-modeling-python/part7/ch32_ensemble/#uncertainty-in-a-land-change-model) (quanto o mapa simulado depende dos coeficientes, e por que concordância entre rodadas não é acerto).
 - Costa (2026a), cap. 30 (verificação contra uma implementação de referência) e cap. 26 (modelos de mudança de uso da terra).
-- Costa (2026c), encontro 13 (a mesma validação com a alocação discreta, no lab15).
 - Pontius et al. (2008), sobretudo a comparação de vários modelos com o modelo nulo.
 
 ## Referências
@@ -68,8 +67,6 @@ Abra o [notebook do encontro 13](../notebooks/encontro13_validacao_cenarios.ipyn
 AGUIAR, A. P. D.; CARNEIRO, T.; ANDRADE, P.; ASSIS, T. LuccME-TerraME: an open-source framework for spatially explicit land use change modelling. *GLP News*, v. 8, p. 21–23, 2012.
 
 COSTA, S. S. *Geospatial Modeling with Python*. São Luís: LambdaGeo/UFMA, 2026a. Disponível em: <https://github.com/LambdaGeo/geospatial-modeling-python>.
-
-COSTA, S. S. *Modelagem Dinâmica Espacial*: notas de curso. São Luís: LambdaGeo/UFMA, 2026c. Disponível em: <https://lambdageo-edu.github.io/curso-modelagem-dinamica-espacial/>.
 
 PONTIUS JR., R. G.; HUFFAKER, D.; DENMAN, K. Useful techniques of validation for spatially explicit land-change models. *Ecological Modelling*, v. 179, n. 4, p. 445–461, 2004. DOI: 10.1016/j.ecolmodel.2004.05.010.
 

@@ -87,8 +87,12 @@ nav:
       - "4. Dados vetoriais":
           - Notas de aula: encontros/04-vetor.md
           - Notebook: notebooks/encontro04_vetor.ipynb
-      - "5. Raster e sensoriamento remoto": encontros/05-raster-sensoriamento.md
-      - "6. Integração raster-vetor: a grade": encontros/06-integracao.md
+      - "5. Raster e sensoriamento remoto":
+          - Notas de aula: encontros/05-raster-sensoriamento.md
+          - Notebook: notebooks/encontro05_raster.ipynb
+      - "6. Integração raster-vetor: a grade":
+          - Notas de aula: encontros/06-integracao.md
+          - Notebook: notebooks/encontro06_grade.ipynb
       - "7. Padrões de pontos":
           - Notas de aula: encontros/07-pontos.md
           - Notebook: notebooks/encontro07_pontos.ipynb
@@ -106,6 +110,7 @@ nav:
           - Notebook: notebooks/encontro11_automatos_celulares.ipynb
       - "12. Mudança de uso da terra":
           - Notas de aula: encontros/12-mudanca-uso-terra.md
+          - Ficha de leitura: encontros/12-ficha.md
           - Notebook: notebooks/encontro12_mudanca_uso_terra.ipynb
       - "13. Validação e cenários":
           - Notas de aula: encontros/13-validacao-cenarios.md

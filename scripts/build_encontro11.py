@@ -436,8 +436,6 @@ cells.append(md("""✏️ **Pergunta 4.** Alto Parnaíba, a 140 km de Balsas (de
 
 COSTA, S. S. *Geospatial Modeling with Python*. São Luís: LambdaGeo/UFMA, 2026a. Caps. 18 e 24.
 
-COSTA, S. S. *Modelagem Dinâmica Espacial*: notas de curso. São Luís: LambdaGeo/UFMA, 2026c. Encontro 6.
-
 COSTA, S. S.; SANTOS JUNIOR, N. J.; SOUSA, F. M.; BEZERRA, D. S. DisSModel: a Python framework for spatially explicit dynamic modeling. *Journal of Open Source Software*, v. 11, n. 128, 10827, 2026.
 
 GARDNER, M. Mathematical games: the fantastic combinations of John Conway's new solitaire game "life". *Scientific American*, v. 223, n. 4, p. 120–123, 1970.

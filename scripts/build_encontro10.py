@@ -298,8 +298,6 @@ cells.append(md("""O veredicto `identical` diz que nem os bytes mudaram. 🔧 Mu
 
 COSTA, S. S. *Geospatial Modeling with Python*. São Luís: LambdaGeo/UFMA, 2026a. Caps. 17, 21, 23 e 29.
 
-COSTA, S. S. *Modelagem Dinâmica Espacial*: notas de curso. São Luís: LambdaGeo/UFMA, 2026c. Encontros 4 e 5.
-
 COSTA, S. S.; SANTOS JUNIOR, N. J.; SOUSA, F. M.; BEZERRA, D. S. DisSModel: a Python framework for spatially explicit dynamic modeling. *Journal of Open Source Software*, v. 11, n. 128, 10827, 2026.
 
 FORRESTER, J. W. *Industrial Dynamics*. Cambridge: MIT Press, 1961.

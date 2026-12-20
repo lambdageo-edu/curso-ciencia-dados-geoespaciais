@@ -1,7 +1,7 @@
 # Bibliografia
 
 !!! note "Situação das referências"
-    As referências que vêm da disciplina *Modelagem Dinâmica Espacial* já foram conferidas lá. As novas estão marcadas com **(a conferir)** até que volume, páginas, edição e DOI sejam conferidos na fonte.
+    As referências sem marca já foram conferidas. As demais estão marcadas com **(a conferir)** até que volume, páginas, edição e DOI sejam conferidos na fonte.
 
 ## Básica
 

@@ -1,7 +1,7 @@
 # 6. Integração raster-vetor: a grade
 
 !!! note "Material em preparação"
-    O notebook deste encontro ainda não foi escrito.
+    As notas de aula deste encontro ainda não foram escritas. O [notebook](../notebooks/encontro06_grade.ipynb) monta uma grade com o DisSCube a partir de um raster, de linhas, de pontos e de polígonos, e a confere com a que o TerraME produziu.
 
 ## Conteúdo
 

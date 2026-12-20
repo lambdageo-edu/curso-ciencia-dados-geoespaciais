@@ -55,13 +55,10 @@ Abra o [notebook do encontro 11](../notebooks/encontro11_automatos_celulares.ipy
 ## Leitura de apoio
 
 - Costa (2026a), caps. 18 e 24.
-- Costa (2026c), encontro 6.
 
 ## Referências
 
 COSTA, S. S. *Geospatial Modeling with Python*. São Luís: LambdaGeo/UFMA, 2026a. Disponível em: <https://github.com/LambdaGeo/geospatial-modeling-python>.
-
-COSTA, S. S. *Modelagem Dinâmica Espacial*: notas de curso. São Luís: LambdaGeo/UFMA, 2026c. Disponível em: <https://lambdageo-edu.github.io/curso-modelagem-dinamica-espacial/>.
 
 COSTA, S. S.; SANTOS JUNIOR, N. J.; SOUSA, F. M.; BEZERRA, D. S. DisSModel: a Python framework for spatially explicit dynamic modeling. *Journal of Open Source Software*, v. 11, n. 128, 10827, 2026. DOI: 10.21105/joss.10827.
 

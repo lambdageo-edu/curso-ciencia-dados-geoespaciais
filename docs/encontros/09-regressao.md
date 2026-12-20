@@ -8,7 +8,7 @@ Estas notas acompanham o nono encontro, que fecha o bloco de análise espacial e
 - **Duas histórias, dois modelos** (Anselin, 1988). Na defasagem espacial (SAR), $y = \rho Wy + X\beta + \varepsilon$, o próprio *y* transborda para os vizinhos, e os coeficientes do MQO ficam viesados. No erro espacial (SEM), $y = X\beta + u$ com $u = \lambda Wu + \varepsilon$, só o que ficou de fora varia no espaço, e o MQO dá erros-padrão pequenos demais. Os testes LM e as suas versões robustas indicam qual usar (Anselin, 2005); quando os dois robustos são significativos, como no Maranhão, o candidato é o modelo de **Durbin espacial**, que acrescenta *WX*.
 - **O β da defasagem não é o efeito.** O que se compara com a inclinação do MQO é o **impacto total**, β / (1 − ρ) para *W* padronizada por linha, que soma o efeito direto e o que transborda (LeSage e Pace, 2009). No Maranhão, com ρ ≈ 0,61, o β cru da agropecuária é 0,34, o impacto total é 0,88 e a inclinação do MQO é 1,37: o MQO exagera a associação, e mais da metade do impacto total é indireta.
 - **Um termo espacial absorve o que faltou.** O modelo de Durbin sugere que a agropecuária do próprio município pesa contra e a dos vizinhos, a favor. A distância de Cook mostra, entre os municípios mais influentes, Godofredo Viana e Santo Antônio dos Lopes, com mais de 80% do valor adicionado na indústria; acrescentando a participação da indústria, o R² vai de 0,12 a 0,71 e a história se desfaz. Os testes dizem que falta algo com forma espacial, não o quê.
-- **O potencial do lab01 ordena, não explica.** No Acre, o modelo de erro espacial (λ ≈ 0,91) mantém o coeficiente das rodovias, mas o seu z cai de cerca de −19 para −4; o dos assentamentos cai à metade, e a fertilidade perde o efeito. Para **ordenar** as células, que é o uso do potencial no LuccME, os valores-p não são necessários; para escolher variáveis ou ler os coeficientes como efeitos, o MQO é otimista. Os coeficientes são os do script do lab01 (Costa, 2026c, encontro 11), e o encontro 13 confere se o modelo acerta onde o desmatamento aconteceu.
+- **O potencial do lab01 ordena, não explica.** No Acre, o modelo de erro espacial (λ ≈ 0,91) mantém o coeficiente das rodovias, mas o seu z cai de cerca de −19 para −4; o dos assentamentos cai à metade, e a fertilidade perde o efeito. Para **ordenar** as células, que é o uso do potencial no LuccME, os valores-p não são necessários; para escolher variáveis ou ler os coeficientes como efeitos, o MQO é otimista. Os coeficientes são os do script do lab01 (Costa, 2026a, cap. 26), e o encontro 13 confere se o modelo acerta onde o desmatamento aconteceu.
 
 ## Prática
 
@@ -23,7 +23,6 @@ Abra o [notebook do encontro 9](../notebooks/encontro09_regressao.ipynb) no Cola
 ## Leitura de apoio
 
 - Costa (2026a), [cap. 13](https://lambdageo.github.io/geospatial-modeling-python/part2/ch13_regression/) (o roteiro deste encontro, em inglês, com o código completo).
-- Costa (2026c), encontro 11, parte 1 (o potencial do lab01).
 - Rey, Arribas-Bel e Wolf (2023), cap. 11 (regressão espacial).
 - Druck et al. (2004), cap. 5 **(a conferir)**.
 
@@ -34,8 +33,6 @@ ANSELIN, L. *Spatial Econometrics*: methods and models. Dordrecht: Kluwer, 1988.
 ANSELIN, L. *Exploring Spatial Data with GeoDa*: a workbook. Urbana: University of Illinois, 2005. **(a conferir)**
 
 COSTA, S. S. *Geospatial Modeling with Python*. São Luís: LambdaGeo/UFMA, 2026a. Disponível em: <https://github.com/LambdaGeo/geospatial-modeling-python>.
-
-COSTA, S. S. *Modelagem Dinâmica Espacial*: notas de curso. São Luís: LambdaGeo/UFMA, 2026c. Disponível em: <https://lambdageo-edu.github.io/curso-modelagem-dinamica-espacial/>.
 
 DRUCK, S.; CARVALHO, M. S.; CÂMARA, G.; MONTEIRO, A. M. V. (ed.). *Análise Espacial de Dados Geográficos*. Planaltina: Embrapa, 2004.
 
